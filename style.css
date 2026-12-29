@@ -1,0 +1,55 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; line-height: 1.5; background: #f4f5f7; color: #222; }
+.hero { background: #14213d; color: #fff; text-align: center; padding: 60px 20px; }
+.services { padding: 60px 20px; text-align: center; }
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 30px auto 0;
+}
+.card {
+  flex: 1 1 250px;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+.icon { font-size: 48px; }
+.price { margin-top: auto; font-size: 1.3rem; font-weight: bold; color: #c0392b; }
+footer { background: #14213d; color: #fff; text-align: center; padding: 20px; }
+
+.contact { padding: 60px 20px; text-align: center; background: #fff; }
+.contact h2 { margin-bottom: 16px; }
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 480px;
+  margin: 30px auto 0;
+  text-align: left;
+}
+.contact-form label { font-weight: bold; }
+.contact-form input, .contact-form textarea {
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font: inherit;
+}
+.contact-form button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #c0392b;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}

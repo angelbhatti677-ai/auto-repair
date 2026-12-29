@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Auto Repair</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>North Star Auto Repair</h1>
+    <p>Honest repairs to keep you on the road.</p>
+  </header>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🛢️</div>
+        <h3>Oil Change</h3>
+        <p>Fresh oil and a new filter to keep your engine running smoothly.</p>
+        <span class="price">From $39</span>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🛑</div>
+        <h3>Brake Repair</h3>
+        <p>Pad and rotor service so you can stop safely every time.</p>
+        <span class="price">From $149</span>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🔧</div>
+        <h3>Engine Check</h3>
+        <p>A full diagnostic to find out why your warning light is on.</p>
+        <span class="price">From $59</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: <a href="tel:+12185550142">(218) 555-0142</a></p>
+    <p>Address: 123 Main Street, Your City, MN</p>
+
+    <form class="contact-form" method="post">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="car">Car model</label>
+      <input type="text" id="car" name="car">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>North Star Auto Repair</p>
+    <p>Hours: Mon–Fri 8 AM–6 PM, Sat 9 AM–2 PM, Sun closed</p>
+    <p>&copy; 2026</p>
+  </footer>
+</body>
+</html>
